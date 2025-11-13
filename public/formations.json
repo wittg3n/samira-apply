@@ -1,0 +1,138 @@
+
+[
+  {
+    "title": "Acoustique",
+    "subtitle": "International Master Degree's in Electroacoustic (IMDEA)",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE AUPRÈS DE L'ÉTABLISSEMENT", "CAPACITÉ D’ACCUEIL : 14 ÉTUDIANT(S)"],
+    "locations": ["Le Mans Université - Le Mans (72)"],
+    "link": "/formation/0720916E/1702326E3E1R",
+    "university": "Le Mans Université"
+  },
+  {
+    "title": "Actuariat",
+    "subtitle": "Master",
+    "tags": ["Formation initiale", "Alternance"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR", "CAPACITÉ D’ACCUEIL : 35 ÉTUDIANT(S)"],
+    "locations": ["Université de Strasbourg - Strasbourg (67)"],
+    "link": "/formation/0673020V/1000000A1A1R",
+    "university": "Université de Strasbourg"
+  },
+  {
+    "title": "Affaires internationales",
+    "subtitle": "Master",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR"],
+    "locations": ["Université Paris Dauphine-PSL - Paris (75)"],
+    "link": "/formation/0753880Y/1000000A3A1R",
+    "university": "Université Paris Dauphine-PSL"
+  },
+  {
+    "title": "Bio-informatique",
+    "subtitle": "Master",
+    "tags": ["Formation initiale", "Alternance"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR", "CAPACITÉ D’ACCUEIL : 20 ÉTUDIANT(S)"],
+    "locations": ["Université de Lille - Villeneuve d'Ascq (59)"],
+    "link": "/formation/0597148T/1000000EGA1R",
+    "university": "Université de Lille"
+  },
+  {
+    "title": "Chimie",
+    "subtitle": "Master",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR"],
+    "locations": ["Sorbonne Université - Paris (75)"],
+    "link": "/formation/0755887Y/10000018HA1R",
+    "university": "Sorbonne Université"
+  },
+  {
+    "title": "Droit des affaires",
+    "subtitle": "Master",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR", "CAPACITÉ D’ACCUEIL : 40 ÉTUDIANT(S)"],
+    "locations": ["Université Panthéon-Assas - Paris (75)"],
+    "link": "/formation/0751717J/1000001BIA1R",
+    "university": "Université Panthéon-Assas"
+  },
+  {
+    "title": "Économie",
+    "subtitle": "Master",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR"],
+    "locations": ["Toulouse School of Economics - Toulouse (31)"],
+    "link": "/formation/0313233P/1000001CRA1R",
+    "university": "Toulouse School of Economics"
+  },
+  {
+    "title": "Géopolitique",
+    "subtitle": "Master",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE AUPRÈS DE L'ÉTABLISSEMENT"],
+    "locations": ["Institut Français de Géopolitique - Saint-Denis (93)"],
+    "link": "/formation/0932626N/1702581A7A1R",
+    "university": "Institut Français de Géopolitique"
+  },
+  {
+    "title": "Histoire de l'art",
+    "subtitle": "Master",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR"],
+    "locations": ["Université Panthéon-Sorbonne - Paris (75)"],
+    "link": "/formation/0751718K/10000021XA1R",
+    "university": "Université Panthéon-Sorbonne"
+  },
+  {
+    "title": "Informatique",
+    "subtitle": "Master",
+    "tags": ["Formation initiale", "Alternance"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR", "CAPACITÉ D’ACCUEIL : 100 ÉTUDIANT(S)"],
+    "locations": ["Université Claude Bernard Lyon 1 - Villeurbanne (69)"],
+    "link": "/formation/0692131R/10000024NA1R",
+    "university": "Université Claude Bernard Lyon 1"
+  },
+  {
+    "title": "Journalisme",
+    "subtitle": "Master",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR", "CAPACITÉ D’ACCUEIL : 24 ÉTUDIANT(S)"],
+    "locations": ["Sciences Po - Paris (75)"],
+    "link": "/formation/0753464C/1702598SRA1R",
+    "university": "Sciences Po"
+  },
+  {
+    "title": "Marketing, Vente",
+    "subtitle": "Master",
+    "tags": ["Formation initiale", "Alternance"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR"],
+    "locations": ["IAE Paris-Sorbonne - Paris (75)"],
+    "link": "/formation/0753381B/1000002A5A1R",
+    "university": "IAE Paris-Sorbonne"
+  },
+  {
+    "title": "Neurosciences",
+    "subtitle": "Master",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR"],
+    "locations": ["Aix-Marseille Université - Marseille (13)"],
+    "link": "/formation/0134045X/1000002C5A1R",
+    "university": "Aix-Marseille Université"
+  },
+  {
+    "title": "Psychologie",
+    "subtitle": "Master",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR"],
+    "locations": ["Université Paris Cité - Boulogne-Billancourt (92)"],
+    "link": "/formation/0922687N/1000002FMA1R",
+    "university": "Université Paris Cité"
+  },
+  {
+    "title": "Santé publique",
+    "subtitle": "Master",
+    "tags": ["Formation initiale"],
+    "badges": ["CANDIDATURE SUR MONMASTER.GOUV.FR"],
+    "locations": ["Université de Bordeaux - Bordeaux (33)"],
+    "link": "/formation/0333289E/10000030BA1R",
+    "university": "Université de Bordeaux"
+  }
+]
